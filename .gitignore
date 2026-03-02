@@ -8,3 +8,6 @@ obj/
 # OS / misc
 .env
 
+# SQLite database
+MyBackend/app.db
+
